@@ -1,171 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TravelMate</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelMate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
 
-<div class="grain"></div>
-
-<!-- NAV -->
-<header class="nav" id="nav">
-  <div class="nav-inner">
-    <a href="#top" class="logo">TravelMate</a>
-    <nav class="nav-links">
-      <a href="#how">How it works</a>
-      <a href="#features">Features</a>
-      <a href="#stories">Stories</a>
-    </nav>
-    <a href="#get" class="btn btn-primary btn-small">Get the app</a>
-  </div>
-</header>
-
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow">frame 001 / roll 24</p>
-      <h1>Build Your Future With Us</h1>
-      <p class="hero-sub">
-Learn coding from industry experts and kickstart your career.</p>
-      <div class="hero-ctas">
-        <a href="#get" class="btn btn-primary">Get TravelMate — it's free</a>
-        <a href="#how" class="btn btn-ghost">See how it works ↓</a>
+    <!-- NAV -->
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#top" class="logo">TravelMate</a>
+        <nav class="nav-links">
+          <a href="#how">How it works</a>
+          <a href="#features">Features</a>
+          <a href="#stories">Stories</a>
+        </nav>
+        <a href="#get" class="btn btn-primary btn-small">Get the app</a>
       </div>
-      <p class="hero-proof"><span class="dot"></span> 40,000+ rolls developed this week</p>
-    </div>
+    </header>
 
-    <div class="hero-visual" aria-hidden="true">
-      <div class="polaroid p1 develop-on-load">
-        <div class="photo-surface photo-a"></div>
-        <div class="caption">golden hour, tue</div>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">frame 001 / roll 24</p>
+          <h1>Build Your Future With Us</h1>
+          <p class="hero-sub">
+            Learn coding from industry experts and kickstart your career.
+          </p>
+          <div class="hero-ctas">
+            <a href="#get" class="btn btn-primary"
+              >Get TravelMate — it's free</a
+            >
+            <a href="#how" class="btn btn-ghost">See how it works ↓</a>
+          </div>
+          <p class="hero-proof">
+            <span class="dot"></span> 40,000+ rolls developed this week
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="polaroid p1 develop-on-load">
+            <div class="photo-surface photo-a"></div>
+            <div class="caption">golden hour, tue</div>
+          </div>
+          <div class="polaroid p2 develop-on-load" style="--delay: 0.5s">
+            <div class="photo-surface photo-b"></div>
+            <div class="caption">rooftop crew</div>
+          </div>
+          <div class="polaroid p3 develop-on-load" style="--delay: 1s">
+            <div class="photo-surface photo-c"></div>
+            <div class="caption">3am diner</div>
+          </div>
+        </div>
       </div>
-      <div class="polaroid p2 develop-on-load" style="--delay:.5s">
-        <div class="photo-surface photo-b"></div>
-        <div class="caption">rooftop crew</div>
+    </section>
+
+    <!-- LOGO / TRUST STRIP -->
+    <section class="trust-strip">
+      <p>Featured on</p>
+      <div class="trust-marks">
+        <span>The Gazette</span><span>Nightshift</span><span>Halide Weekly</span
+        ><span>Studio Notes</span>
       </div>
-      <div class="polaroid p3 develop-on-load" style="--delay:1s">
-        <div class="photo-surface photo-c"></div>
-        <div class="caption">3am diner</div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how">
+      <p class="section-eyebrow">the process</p>
+      <h2>Three steps. One roll.</h2>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>Shoot</h3>
+          <p>
+            Point, tap, done. Every roll holds 24 frames — no infinite camera
+            roll to lose a moment in.
+          </p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>Develop</h3>
+          <p>
+            Your photo blurs into focus over the next few hours, just like a
+            real print pulled from the tray.
+          </p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>Share</h3>
+          <p>
+            Hand a print to someone who was there. They get to watch it develop
+            on their end too.
+          </p>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- LOGO / TRUST STRIP -->
-<section class="trust-strip">
-  <p>Featured on</p>
-  <div class="trust-marks">
-    <span>The Gazette</span><span>Nightshift</span><span>Halide Weekly</span><span>Studio Notes</span>
-  </div>
-</section>
+    <!-- FEATURES: scroll-developing photos (signature element) -->
+    <section class="features" id="features">
+      <p class="section-eyebrow">the light table</p>
+      <h2>Scroll down. Watch them develop.</h2>
+      <p class="section-sub">
+        This is what a TravelMate print looks like the moment it lands in
+        someone's hand.
+      </p>
 
-<!-- HOW IT WORKS -->
-<section class="how" id="how">
-  <p class="section-eyebrow">the process</p>
-  <h2>Three steps. One roll.</h2>
+      <div class="feature-row">
+        <div class="feature-text">
+          <h3>Real development time</h3>
+          <p>
+            No filters faking it. Frames genuinely resolve from grain to color
+            over a few quiet hours, so opening one still feels like an event.
+          </p>
+        </div>
+        <div class="feature-photo reveal-photo">
+          <div class="photo-surface photo-d"></div>
+        </div>
+      </div>
 
-  <div class="steps">
-    <div class="step">
-      <span class="step-num">01</span>
-      <h3>Shoot</h3>
-      <p>Point, tap, done. Every roll holds 24 frames — no infinite camera roll to lose a moment in.</p>
-    </div>
-    <div class="step">
-      <span class="step-num">02</span>
-      <h3>Develop</h3>
-      <p>Your photo blurs into focus over the next few hours, just like a real print pulled from the tray.</p>
-    </div>
-    <div class="step">
-      <span class="step-num">03</span>
-      <h3>Share</h3>
-      <p>Hand a print to someone who was there. They get to watch it develop on their end too.</p>
-    </div>
-  </div>
-</section>
+      <div class="feature-row reverse">
+        <div class="feature-text">
+          <h3>Rolls, not feeds</h3>
+          <p>
+            24 frames per roll. When it's full, you finish it and start another
+            — a natural pause built right into how you shoot.
+          </p>
+        </div>
+        <div class="feature-photo reveal-photo">
+          <div class="photo-surface photo-e"></div>
+        </div>
+      </div>
 
-<!-- FEATURES: scroll-developing photos (signature element) -->
-<section class="features" id="features">
-  <p class="section-eyebrow">the light table</p>
-  <h2>Scroll down. Watch them develop.</h2>
-  <p class="section-sub">This is what a TravelMate print looks like the moment it lands in someone's hand.</p>
+      <div class="feature-row">
+        <div class="feature-text">
+          <h3>Prints that land in hand</h3>
+          <p>
+            Share a single frame or the whole roll. Recipients watch their copy
+            develop in real time, together with you.
+          </p>
+        </div>
+        <div class="feature-photo reveal-photo">
+          <div class="photo-surface photo-f"></div>
+        </div>
+      </div>
+    </section>
 
-  <div class="feature-row">
-    <div class="feature-text">
-      <h3>Real development time</h3>
-      <p>No filters faking it. Frames genuinely resolve from grain to color over a few quiet hours, so opening one still feels like an event.</p>
-    </div>
-    <div class="feature-photo reveal-photo">
-      <div class="photo-surface photo-d"></div>
-    </div>
-  </div>
+    <!-- STORIES / SOCIAL PROOF -->
+    <section class="stories" id="stories">
+      <p class="section-eyebrow">from the light table</p>
+      <h2>Held by people who were there</h2>
 
-  <div class="feature-row reverse">
-    <div class="feature-text">
-      <h3>Rolls, not feeds</h3>
-      <p>24 frames per roll. When it's full, you finish it and start another — a natural pause built right into how you shoot.</p>
-    </div>
-    <div class="feature-photo reveal-photo">
-      <div class="photo-surface photo-e"></div>
-    </div>
-  </div>
+      <div class="story-grid">
+        <figure class="story-card">
+          <blockquote>
+            Waiting for a photo to finish developing made a Tuesday night feel
+            like it mattered.
+          </blockquote>
+          <figcaption>— Priya, roll no. 12</figcaption>
+        </figure>
+        <figure class="story-card">
+          <blockquote>
+            My friend group has a shared roll going. It's slower than a group
+            chat and somehow better.
+          </blockquote>
+          <figcaption>— Marcus, roll no. 4</figcaption>
+        </figure>
+        <figure class="story-card">
+          <blockquote>
+            I stopped taking 40 photos of the same thing. 24 frames makes you
+            actually choose the shot.
+          </blockquote>
+          <figcaption>— Devika, roll no. 31</figcaption>
+        </figure>
+      </div>
+    </section>
 
-  <div class="feature-row">
-    <div class="feature-text">
-      <h3>Prints that land in hand</h3>
-      <p>Share a single frame or the whole roll. Recipients watch their copy develop in real time, together with you.</p>
-    </div>
-    <div class="feature-photo reveal-photo">
-      <div class="photo-surface photo-f"></div>
-    </div>
-  </div>
-</section>
+    <!-- FINAL CTA -->
+    <section class="final-cta" id="get">
+      <p class="section-eyebrow">start here</p>
+      <h2>Load your first roll.</h2>
+      <p class="section-sub">
+        Free to start. No account needed until your first print is ready to
+        share.
+      </p>
+      <div class="hero-ctas center">
+        <a href="#" class="btn btn-primary btn-large"
+          >Get TravelMate — it's free</a
+        >
+      </div>
+      <p class="fine-print">
+        Available on iOS and Android. Takes about 40 seconds to set up.
+      </p>
+    </section>
 
-<!-- STORIES / SOCIAL PROOF -->
-<section class="stories" id="stories">
-  <p class="section-eyebrow">from the light table</p>
-  <h2>Held by people who were there</h2>
+    <footer class="footer">
+      <div class="footer-inner">
+        <span class="logo">TravelMate</span>
+        <p>© 2026 Lumen Photo Co. Every frame, once.</p>
+      </div>
+    </footer>
 
-  <div class="story-grid">
-    <figure class="story-card">
-      <blockquote>Waiting for a photo to finish developing made a Tuesday night feel like it mattered.</blockquote>
-      <figcaption>— Priya, roll no. 12</figcaption>
-    </figure>
-    <figure class="story-card">
-      <blockquote>My friend group has a shared roll going. It's slower than a group chat and somehow better.</blockquote>
-      <figcaption>— Marcus, roll no. 4</figcaption>
-    </figure>
-    <figure class="story-card">
-      <blockquote>I stopped taking 40 photos of the same thing. 24 frames makes you actually choose the shot.</blockquote>
-      <figcaption>— Devika, roll no. 31</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- FINAL CTA -->
-<section class="final-cta" id="get">
-  <p class="section-eyebrow">start here</p>
-  <h2>Load your first roll.</h2>
-  <p class="section-sub">Free to start. No account needed until your first print is ready to share.</p>
-  <div class="hero-ctas center">
-    <a href="#" class="btn btn-primary btn-large">Get TravelMate — it's free</a>
-  </div>
-  <p class="fine-print">Available on iOS and Android. Takes about 40 seconds to set up.</p>
-</section>
-
-<footer class="footer">
-  <div class="footer-inner">
-    <span class="logo">TravelMate</span>
-    <p>© 2026 Lumen Photo Co. Every frame, once.</p>
-  </div>
-</footer>
-
-<script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
